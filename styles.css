@@ -1,9 +1,16 @@
 body {
-    background-color: rgb(50, 124, 62)
+    background-color: rgb(50, 124, 62);
 font-family:royalblue;
 color :blue;
 }
+
+
 h1 {
 color:brown;
 font-size: 4rem ;
+ }
+
+
+ nav a {
+    color:rgb(42, 188, 13);
 }
