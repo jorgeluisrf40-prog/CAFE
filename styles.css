@@ -1,16 +1,26 @@
 body {
-    background-color: rgb(50, 124, 62);
+    background-color: rgb(124, 50, 51);
 font-family:royalblue;
 color :blue;
 }
 
 
 h1 {
-color:brown;
+color:rgb(95, 145, 95);
 font-size: 4rem ;
  }
 
 
  nav a {
-    color:rgb(42, 188, 13);
+    color:rgb(187, 94, 24);
+    font-size: 5rem;
+}
+
+header {´
+padding: 1.5rem 1rem;
+border-bottom: 1px solid #1A1A1A;
+}
+main {
+    padding: 1.5rem 2rem;
+    border-bottom: 2px solid #2a2a2a;
 }
